@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8"/>
+  <title>LupaSênior</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <h2>LupaSênior</h2>
+
+  <label class="row">
+    <input type="checkbox" id="enabled" checked>
+    <span>Ativar extensão</span>
+  </label>
+
+  <div class="block">
+    <span>🔠 Tamanho do texto</span>
+    <div class="controls">
+      <button id="fontMinus">–</button>
+      <span id="fontScaleValue">1.2x</span>
+      <button id="fontPlus">+</button>
+    </div>
+  </div>
+
+  <label class="row">
+    <input type="checkbox" id="highContrast">
+    <span>🌙 Alto contraste</span>
+  </label>
+
+  <label class="row">
+    <input type="checkbox" id="numberBoost" checked>
+    <span>🔢 Destacar números</span>
+  </label>
+
+  <div class="block">
+    <span>↔️ Espaçamento entre linhas</span>
+    <div class="controls">
+      <button id="lineMinus">–</button>
+      <span id="lineHeightValue">1.6x</span>
+      <button id="linePlus">+</button>
+    </div>
+  </div>
+
+  <button id="resetBtn" class="reset">Restaurar padrão</button>
+
+  <script type="module" src="dist/popup.js"></script>
+</body>
+</html>

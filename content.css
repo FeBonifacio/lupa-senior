@@ -1,0 +1,46 @@
+/* Variáveis globais */
+:root {
+  --ls-scale: 1;
+  --ls-line: 1.5;
+  --ls-letter: 0;
+}
+
+/* Fonte e espaçamento aplicados quando extensão está ativa */
+html.ls-active body,
+html.ls-active body *:not(script, style, svg, canvas, video, audio, input, textarea, select, button) {
+  font-size: calc(var(--ls-scale) * 1em) !important;
+  line-height: var(--ls-line) !important;
+  letter-spacing: var(--ls-letter) !important;
+}
+
+/* Alto contraste */
+html.ls-contrast-high body,
+html.ls-contrast-high body *:not(img, video, svg, canvas) {
+  background-color: #000 !important;
+  color: #fff !important;
+  border-color: #fff !important;
+}
+
+html.ls-contrast-high a {
+  color: #0ff !important;
+  text-decoration: underline !important;
+}
+
+html.ls-contrast-high button,
+html.ls-contrast-high input,
+html.ls-contrast-high select,
+html.ls-contrast-high textarea {
+  background: #222 !important;
+  color: #fff !important;
+  border: 1px solid #fff !important;
+}
+
+/* Destacar números */
+html.ls-number-boost .ls-number {
+  font-weight: bold !important;
+  font-size: 1.3em !important;
+  color: #ffeb3b !important; /* amarelo bem visível */
+  background: #000 !important; /* destaca no fundo */
+  padding: 0 2px;
+  border-radius: 3px;
+}

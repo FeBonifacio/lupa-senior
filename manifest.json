@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "LupaSenior",
+  "version": "0.1.0",
+  "description": "LupaSenior melhora a legibilidade de sites para idosos (tamanho de texto, contraste e destaque de numeros).",
+  "permissions": ["storage", "tabs"],
+  "icons": {
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["dist/content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

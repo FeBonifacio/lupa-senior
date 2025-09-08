@@ -1,0 +1,17 @@
+{
+  "name": "lupasenior",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/chrome": "^0.1.6",
+    "typescript": "^5.9.2"
+  }
+}
